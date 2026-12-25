@@ -43,6 +43,7 @@ func StartServer() {
 	// สร้าง Route แบบง่ายๆ เอาไว้เทสระบบ
 	router.GET("/ping", ping)
 	controller.CustomerController(router)
+	controller.ElderController(router)
 
 	// ดึงพอร์ตที่ต้องการใช้งาน
 	port := os.Getenv("SERVER_PORT")
