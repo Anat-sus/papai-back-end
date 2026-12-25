@@ -1,0 +1,10 @@
+.git
+.github
+.env
+.env.*
+tmp
+*.log
+*.exe
+docker-compose*.yml
+Dockerfile
+AI-DEPLOY-*.md
