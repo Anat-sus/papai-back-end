@@ -29,7 +29,7 @@ func NewDbConnection() (*gorm.DB, error) {
 		dsn = strings.Replace(dsn, "DB_HOST", os.Getenv("DB_HOST"), 1)
 		dsn = strings.Replace(dsn, "DB_PORT", os.Getenv("DB_PORT"), 1)
 		dsn = strings.Replace(dsn, "DB_NAME", os.Getenv("DB_NAME"), 1)
-		log.Println(dsn)
+		// log.Println(dsn)
 
 		// เปิดการเชื่อมต่อด้วย GORM
 		database, err := gorm.Open(postgres.Open(dsn), &gorm.Config{})
