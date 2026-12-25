@@ -18,7 +18,8 @@ func StartServer() {
 	// โหลด Environment Variables จากไฟล์ .env
 	err := godotenv.Load()
 	if err != nil {
-		panic("Error loading .env file")
+		// panic("Error loading .env file")
+		log.Print("Error loading .env file")
 	}
 
 	// ตั้งค่าโหมดการทำงานของ Gin (เช่น debug หรือ release)

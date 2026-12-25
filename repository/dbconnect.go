@@ -18,7 +18,8 @@ func NewDbConnection() (*gorm.DB, error) {
 		// โหลดค่าจาก .env เพื่อความปลอดภัย
 		err := godotenv.Load()
 		if err != nil {
-			panic("Error loading .env file")
+			// panic("Error loading .env file")
+			log.Println("Error loading .env file")
 		}
 
 		// นำค่าจริงใน .env ไปเปลี่ยนใส่ใน DSN format template
